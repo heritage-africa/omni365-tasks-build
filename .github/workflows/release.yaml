@@ -37,7 +37,7 @@ jobs:
       # ⚙️ Setup Nextcloud environment + Krankerl
       # ---------------------------------------------------------
       - name: Setup Nextcloud environment
-        uses: ChristophWurst/setup-nextcloud@v0.3.2
+        uses: ChristophWurst/setup-nextcloud@v0.4.1
         with:
           node-version: ${{ steps.versions.outputs.nodeVersion }}
           npm-version: ${{ steps.versions.outputs.npmVersion }}
